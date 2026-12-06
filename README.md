@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./header.svg" width="100%" alt="Ming Lu — Quantitative finance, statistical learning, risk modeling" />
+  <img src="./header.svg" width="100%" alt="None Leon — Quantitative finance, statistical learning, risk modeling" />
 </p>
 
 <p align="center">

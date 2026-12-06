@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
-<title id="title">Ming Lu — Quantitative research</title>
+<title id="title">None Leon — Quantitative research</title>
 <desc id="desc">A dark navy research banner with fine blue mathematical curves. Quantitative finance, statistical learning, and risk modeling.</desc>
 <defs>
   <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0a101c"/><stop offset="1" stop-color="#131f32"/></linearGradient>
@@ -19,7 +19,7 @@
 <circle cx="1065" cy="207" r="3" fill="#76b5ed"/>
 <path d="M56 55H83" stroke="#89b4fa" stroke-width="3"/>
 <text x="97" y="60" fill="#9cb2cd" font-family="monospace" font-size="13" letter-spacing="3">NONELEON / RESEARCH &amp; CODE</text>
-<text x="54" y="158" fill="#f0f5fc" font-family="Segoe UI,Arial,sans-serif" font-size="76" font-weight="600" letter-spacing="-3">Ming Lu</text>
+<text x="54" y="158" fill="#f0f5fc" font-family="Segoe UI,Arial,sans-serif" font-size="76" font-weight="600" letter-spacing="-3">None Leon</text>
 <text x="58" y="209" fill="#b8c9df" font-family="Segoe UI,Arial,sans-serif" font-size="22">Models. Inference. Financial systems.</text>
 <path d="M58 252H670" stroke="#304158"/>
 <text x="58" y="286" fill="#93b7e8" font-family="monospace" font-size="12" letter-spacing="1.4">QUANTITATIVE FINANCE / STATISTICAL LEARNING / RISK MODELING</text>
