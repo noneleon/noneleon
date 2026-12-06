@@ -69,7 +69,7 @@ Fraud-detection models, risk early-warning systems, and analytics pipelines for 
 <summary><b>Education & quantitative foundations</b></summary>
 <br>
 
-- **MITx MicroMasters — Finance** · 2026
+- **MITx MicroMasters — Finance** · 2023-2026 Capstone 96%
 - **MITx MicroMasters — Statistics & Data Science** · 2022–2025 · Capstone: 94%
 - **MITx MicroMasters — Data, Economics, and Development Policy** · 2019–2022
 - **Henan University — Bachelor of Public Finance** · 2014–2018
