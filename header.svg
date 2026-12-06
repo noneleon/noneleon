@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+<title id="title">Ming Lu — Quantitative research</title>
+<desc id="desc">A dark navy research banner with fine blue mathematical curves. Quantitative finance, statistical learning, and risk modeling.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0a101c"/><stop offset="1" stop-color="#131f32"/></linearGradient>
+  <linearGradient id="line"><stop stop-color="#5686ff" stop-opacity="0.1"/><stop offset="0.5" stop-color="#81baff"/><stop offset="1" stop-color="#7ce4db"/></linearGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#8cb8ed" stroke-opacity="0.06"/></pattern>
+</defs>
+<rect width="1200" height="390" rx="18" fill="url(#bg)"/>
+<rect width="1200" height="390" rx="18" fill="url(#grid)"/>
+<g fill="none" stroke="#548bc2" stroke-width="1" opacity="0.25">
+<ellipse cx="988" cy="165" rx="140" ry="96" transform="rotate(-35 988 165)"/>
+<ellipse cx="988" cy="165" rx="140" ry="64" transform="rotate(-35 988 165)"/>
+<ellipse cx="988" cy="165" rx="140" ry="30" transform="rotate(-35 988 165)"/>
+<path d="M846 241L1130 89M910 37L1066 293"/>
+</g>
+<path d="M755 287C825 287 844 269 872 225S923 103 969 111 1009 231 1065 207 1114 122 1184 127" fill="none" stroke="url(#line)" stroke-width="2"/>
+<circle cx="969" cy="111" r="4" fill="#a5e4fa"/>
+<circle cx="1065" cy="207" r="3" fill="#76b5ed"/>
+<path d="M56 55H83" stroke="#89b4fa" stroke-width="3"/>
+<text x="97" y="60" fill="#9cb2cd" font-family="monospace" font-size="13" letter-spacing="3">NONELEON / RESEARCH &amp; CODE</text>
+<text x="54" y="158" fill="#f0f5fc" font-family="Segoe UI,Arial,sans-serif" font-size="76" font-weight="600" letter-spacing="-3">Ming Lu</text>
+<text x="58" y="209" fill="#b8c9df" font-family="Segoe UI,Arial,sans-serif" font-size="22">Models. Inference. Financial systems.</text>
+<path d="M58 252H670" stroke="#304158"/>
+<text x="58" y="286" fill="#93b7e8" font-family="monospace" font-size="12" letter-spacing="1.4">QUANTITATIVE FINANCE / STATISTICAL LEARNING / RISK MODELING</text>
+<text x="58" y="348" fill="#677e9a" font-family="monospace" font-size="11" letter-spacing="2">PYTHON · R · SQL · RUST</text>
+<text x="1138" y="348" text-anchor="end" fill="#677e9a" font-family="monospace" font-size="11" letter-spacing="2">RESEARCH / BUILD / REFINE</text>
+</svg>
