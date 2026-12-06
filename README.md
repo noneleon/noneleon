@@ -20,36 +20,7 @@ I am interested in how models behave under uncertainty: the assumptions behind a
 | Valuation & capital structure | Causal inference & program evaluation | Market, credit & systemic risk |
 | Monte Carlo & backtesting | Statistical & machine learning models | Financial AI reasoning evaluation |
 
-### Code & notes
 
-This is my working collection of programming projects and study material.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<h4><a href="https://github.com/noneleon/Python-Developer-projects">Python / Project collection ↗</a></h4>
-<p>Practice projects including a loan calculator, matrix processor, duplicate-file handler, and small applications.</p>
-<sub>PYTHON · APPLIED PROGRAMMING</sub>
-</td>
-<td width="50%" valign="top">
-<h4><a href="https://github.com/noneleon/MIT-DS-notes">Statistics / Study notes ↗</a></h4>
-<p>Notes from my study of statistics and data science, including probability material.</p>
-<sub>STATISTICS · PROBABILITY · TEX</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h4><a href="https://github.com/noneleon/rust-developer">Rust / Language practice ↗</a></h4>
-<p>Rust exercises and experiments, including traits and core language concepts.</p>
-<sub>RUST · LANGUAGE FUNDAMENTALS</sub>
-</td>
-<td width="50%" valign="top">
-<h4><a href="https://github.com/noneleon/deep-learning">Deep learning / Notebooks ↗</a></h4>
-<p>A repository of deep-learning study material and notebooks.</p>
-<sub>MACHINE LEARNING · JUPYTER</sub>
-</td>
-</tr>
-</table>
 
 ### Technical toolkit
 
